@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A. Jenito Seedoo</title>
+<meta name="theme-color" content="#10243A">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Jenito Seedoo">
+<style>
+:root{--blue:#10243A;--gold:#D4B978;--gold2:#F2DEAD;--pearl:#F5F3ED}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:#0b1a2b;display:flex;justify-content:center;align-items:flex-start;padding:18px 12px;font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--pearl)}
+.card{position:relative;width:100%;max-width:420px;background:var(--blue);border-radius:4px;padding:40px 26px 34px;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.55)}
+.frame{position:absolute;inset:12px;border:1px solid var(--gold);pointer-events:none}
+.c{position:absolute;width:44px;height:44px;border-color:var(--gold2);border-style:solid;border-width:0}
+.tl{top:12px;left:12px;border-top-width:3px;border-left-width:3px}.tr{top:12px;right:12px;border-top-width:3px;border-right-width:3px}
+.bl{bottom:12px;left:12px;border-bottom-width:3px;border-left-width:3px}.br{bottom:12px;right:12px;border-bottom-width:3px;border-right-width:3px}
+.mono{font-family:Georgia,serif;font-style:italic;color:var(--gold);font-size:30px;margin-bottom:14px}
+.photo{width:128px;height:128px;margin:0 auto 18px;border-radius:50%;padding:3px;background:linear-gradient(135deg,var(--gold),var(--gold2),var(--gold))}
+.photo img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid var(--blue);display:block}
+h1{font-family:Georgia,serif;font-weight:400;font-size:31px;background:linear-gradient(135deg,var(--gold),var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:12px}
+.titles p{font-size:15.5px;line-height:1.5}
+hr{border:0;height:1px;background:var(--gold);margin:22px 6px}
+.rows{position:relative;text-align:left;padding:0 4px}
+.rows a.short{padding-right:80px;white-space:nowrap;word-break:normal;font-size:14.5px}
+.qr{position:absolute;right:4px;top:6px;width:72px;height:72px;padding:4px;background:#F5F3ED;border:1.5px solid var(--gold);border-radius:3px}
+.qr img{width:100%;height:100%;display:block;image-rendering:pixelated}
+@media(max-width:380px){.rows a.short{padding-right:64px;font-size:13.5px;gap:10px}.qr{width:58px;height:58px;padding:3px;top:10px}}
+.rows a{display:flex;align-items:center;gap:14px;color:var(--pearl);text-decoration:none;font-size:15.5px;padding:7px 0;word-break:break-all}
+.rows svg{flex:none;width:24px;height:24px;fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linejoin:round}
+.save{display:block;margin:24px 4px 20px;padding:15px;border-radius:4px;background:linear-gradient(135deg,var(--gold),var(--gold2),var(--gold));color:var(--blue);font-weight:700;font-size:16px;letter-spacing:.6px;text-decoration:none}
+.save.alt{margin-top:-8px;background:none;border:1.3px solid var(--gold);color:var(--gold)}
+.btns{display:flex;justify-content:space-between}
+.btns a{flex:1;color:var(--pearl);text-decoration:none;font-size:11px}
+.btns span{display:flex;align-items:center;justify-content:center;width:48px;height:48px;margin:0 auto 6px;border:1.3px solid var(--gold);border-radius:50%}
+.btns svg{width:22px;height:22px;fill:var(--gold)}
+</style></head><body>
+<div class="card">
+ <div class="frame"></div><i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i>
+ <div class="mono">JS</div>
+ <div class="photo"><img src="photo.jpg" alt="A. Jenito Seedoo"></div>
+ <h1>A. Jenito Seedoo</h1>
+ <div class="titles"><p>City Councillor</p><p>Former Lord Mayor of Port Louis</p><p>Blockchain Specialist</p></div>
+ <hr>
+ <div class="rows">
+  <a class="qr" href="qr.html" aria-label="Show my QR code"><img src="qr-small.png" alt="QR code to my card"></a>
+  <a class="short" href="tel:+23052573579"><svg viewBox="125 226 40 36"><path d="M132 232 L137 230 L143 238 L140 242 Q144 249 151 250 L155 246 L162 251 L159 257 Q140 260 132 239 Z"/></svg>+230 5257 3579</a>
+  <a class="short" href="mailto:jenitoseedoo@gmail.com"><svg viewBox="129 265 32 28"><rect x="133" y="271" width="24" height="16" rx="2"/><path d="M133 272 L145 281 L157 272"/></svg>jenitoseedoo@gmail.com</a>
+  <a href="https://www.linkedin.com/in/jenitoseedoo"><svg viewBox="131 297 28 28"><rect x="135" y="301" width="20" height="20" rx="2"/><text x="145" y="316" font-size="14" font-weight="bold" fill="#D4B978" stroke="none" text-anchor="middle" font-family="Arial">in</text></svg>www.linkedin.com/in/jenitoseedoo</a>
+ </div>
+ <a class="save" href="Jenito-Seedoo.vcf" download>+ SAVE TO CONTACTS</a>
+<a class="save alt" id="saveimg" href="Jenito-Seedoo-card.jpg" download>&#8595; SAVE CARD AS IMAGE</a>
+ <div class="btns">
+  <a href="tel:+23052573579"><span><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span>Call</a>
+  <a href="https://wa.me/23052573579"><span><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.7-.6 13.4 13.4 0 0 1-5.1-4.5c-.4-.5-1.1-1.6-1.1-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.5.5c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.1.1.7-.1 1.4z"/></svg></span>WhatsApp</a>
+  <a href="mailto:jenitoseedoo@gmail.com"><span><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg></span>Email</a>
+  <a href="https://www.linkedin.com/in/jenitoseedoo"><span><svg viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 0 0-2 2v14c0 1.1.9 2 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zM8.3 18H5.7V9.7h2.6zM7 8.6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zM18.3 18h-2.6v-4c0-1 0-2.2-1.4-2.2s-1.6 1-1.6 2.1V18h-2.6V9.7h2.5v1.1c.4-.7 1.2-1.3 2.5-1.3 2.6 0 3.1 1.7 3.1 4z"/></svg></span>LinkedIn</a>
+  <a href="https://www.facebook.com/jenito.seedoo"><span><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></span>Facebook</a>
+ </div>
+</div>
+<script>
+let cardFile=null;
+fetch('Jenito-Seedoo-card.jpg').then(r=>r.blob()).then(b=>{cardFile=new File([b],'Jenito-Seedoo-card.jpg',{type:'image/jpeg'})}).catch(()=>{});
+document.getElementById('saveimg').addEventListener('click',e=>{
+ if(cardFile&&navigator.canShare&&navigator.canShare({files:[cardFile]})){
+  e.preventDefault();
+  navigator.share({files:[cardFile],title:'A. Jenito Seedoo'}).catch(()=>{});
+ }
+});
+</script>
+</body></html>
